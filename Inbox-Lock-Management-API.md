@@ -1,0 +1,26 @@
+See [Inbox Lock Management API](../api/routes/locks.api.md) for full details.
+
+---
+
+## Overview
+APIs for managing locked inboxes for users. All responses include a `templateContext` for UI integration.
+
+## Endpoints
+- GET `/api/locks/`
+- POST `/api/locks/`
+- DELETE `/api/locks/:address`
+- GET `/api/locks/:address/status`
+
+## Example Response
+```
+{
+  "success": true,
+  "data": ["user1@example.com", "user2@example.com"],
+  "count": 2,
+  "total": 2,
+  "templateContext": {
+    "userId": "abc123",
+    "config": { "maxLockedInboxes": 3 }
+  }
+}
+```
