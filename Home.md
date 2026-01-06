@@ -4,7 +4,7 @@ Welcome to the 48hr.email API documentation wiki!
 This wiki provides detailed documentation for all API endpoints available in the 48hr.email service, including authentication, account management, inbox/mail operations, statistics, configuration, and inbox locking.
 
 ## API Modules
-- [Account API](Account-API.md)
+- [Account API](/Account-Management-API)
 - [Auth API](Auth-API.md)
 - [Config API](Config-API.md)
 - [Inbox API](Inbox-API.md)
