@@ -5,12 +5,12 @@ This wiki provides detailed documentation for all API endpoints available in the
 
 ## API Modules
 - [Account API](./Account-Management-API)
-- [Auth API](Auth-API.md)
-- [Config API](Config-API.md)
-- [Inbox API](Inbox-API.md)
-- [Mail API](Mail-API.md)
-- [Stats API](Stats-API.md)
-- [Locks API](Locks-API.md)
+- [Auth API](./Authentication-API)
+- [Config API](./Configuration-API)
+- [Inbox API](./Inbox-&-Mail-Retrieval-API)
+- [Locks API](./Inbox-Lock-Management-API)
+- [Mail API](./Mail-Operations-API)
+- [Stats API](./Statistics-API)
 
 ## Usage
 Each page contains:
