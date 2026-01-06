@@ -6,10 +6,10 @@ See [Authentication API](../api/routes/auth.api.md) for full details.
 User registration, login, logout, and session management.
 
 ## Endpoints
-- POST `/api/auth/register`
-- POST `/api/auth/login`
-- POST `/api/auth/logout`
-- GET `/api/auth/session`
+- POST `/api/v1/auth/register`
+- POST `/api/v1/auth/login`
+- POST `/api/v1/auth/logout`
+- GET `/api/v1/auth/session`
 
 ## Example Response
 ```
