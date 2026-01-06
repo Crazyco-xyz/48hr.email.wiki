@@ -1,4 +1,4 @@
-See [Authentication API](../api/routes/auth.api.md) for full details.
+See [Authentication API](../tree/main/infrastructure/web/api/routes/auth.api.md) for full details.
 
 ---
 
