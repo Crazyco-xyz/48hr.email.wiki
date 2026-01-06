@@ -6,9 +6,9 @@ See [Configuration API](../api/routes/config.api.md) for full details.
 Public endpoints for configuration, domains, limits, and features.
 
 ## Endpoints
-- GET `/api/config/domains`
-- GET `/api/config/limits`
-- GET `/api/config/features`
+- GET `/api/v1/config/domains`
+- GET `/api/v1/config/limits`
+- GET `/api/v1/config/features`
 
 ## Example Response
 ```
