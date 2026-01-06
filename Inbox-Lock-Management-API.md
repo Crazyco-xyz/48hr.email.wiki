@@ -6,10 +6,10 @@ See [Inbox Lock Management API](../api/routes/locks.api.md) for full details.
 APIs for managing locked inboxes for users. All responses include a `templateContext` for UI integration.
 
 ## Endpoints
-- GET `/api/locks/`
-- POST `/api/locks/`
-- DELETE `/api/locks/:address`
-- GET `/api/locks/:address/status`
+- GET `/api/v1/locks/`
+- POST `/api/v1/locks/`
+- DELETE `/api/v1/locks/:address`
+- GET `/api/v1/locks/:address/status`
 
 ## Example Response
 ```
