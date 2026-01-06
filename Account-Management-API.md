@@ -6,14 +6,14 @@ See [Account Management API](../api/routes/account.api.md) for full details.
 Manage user accounts, forwarding emails, locked inboxes, and API tokens.
 
 ## Endpoints
-- GET `/api/account/`
-- POST `/api/account/verify-email`
-- DELETE `/api/account/verify-email/:id`
-- POST `/api/account/change-password`
-- DELETE `/api/account/`
-- GET `/api/account/token`
-- POST `/api/account/token`
-- DELETE `/api/account/token`
+- GET `/api/v1/account/`
+- POST `/api/v1/account/verify-email`
+- DELETE `/api/v1/account/verify-email/:id`
+- POST `/api/v1/account/change-password`
+- DELETE `/api/v1/account/`
+- GET `/api/v1/account/token`
+- POST `/api/v1/account/token`
+- DELETE `/api/v1/account/token`
 
 ## Example Response
 ```
