@@ -6,10 +6,10 @@ See [Inbox & Mail Retrieval API](../api/routes/inbox.api.md) for full details.
 Endpoints for listing emails, retrieving full/raw emails, and downloading attachments.
 
 ## Endpoints
-- GET `/api/inbox/:address`
-- GET `/api/inbox/:address/:uid`
-- GET `/api/inbox/:address/:uid/raw`
-- GET `/api/inbox/:address/:uid/attachment/:checksum`
+- GET `/api/v1/inbox/:address`
+- GET `/api/v1/inbox/:address/:uid`
+- GET `/api/v1/inbox/:address/:uid/raw`
+- GET `/api/v1/inbox/:address/:uid/attachment/:checksum`
 
 ## Example Response
 ```
