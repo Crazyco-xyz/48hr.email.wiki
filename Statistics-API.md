@@ -1,4 +1,4 @@
-See [Statistics API](../api/routes/stats.api.md) for full details.
+See [Statistics API](../tree/main/infrastructure/web/api/routes/stats.api.md) for full details.
 
 ---
 
