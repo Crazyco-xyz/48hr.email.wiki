@@ -1,4 +1,4 @@
-See [Configuration API](../api/routes/config.api.md) for full details.
+See [Configuration API](../tree/main/infrastructure/web/api/routes/config.api.md) for full details.
 
 ---
 
