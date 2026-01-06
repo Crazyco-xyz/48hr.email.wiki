@@ -6,8 +6,8 @@ See [Statistics API](../api/routes/stats.api.md) for full details.
 Endpoints for retrieving statistics and historical data.
 
 ## Endpoints
-- GET `/api/stats/`
-- GET `/api/stats/enhanced`
+- GET `/api/v1/stats/`
+- GET `/api/v1/stats/enhanced`
 
 ## Example Response
 ```
