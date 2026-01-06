@@ -1,4 +1,4 @@
-See [Account Management API](..tree/main/infrastructure/web/api/routes/account.api.md) for full details.
+See [Account Management API](../tree/main/infrastructure/web/api/routes/account.api.md) for full details.
 
 ---
 
