@@ -1,4 +1,4 @@
-See [Inbox Lock Management API](../api/routes/locks.api.md) for full details.
+See [Inbox Lock Management API](../tree/main/infrastructure/web/api/routes/locks.api.md) for full details.
 
 ---
 
