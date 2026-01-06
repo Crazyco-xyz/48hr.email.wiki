@@ -1,4 +1,4 @@
-See [Mail Operations API](../api/routes/mail.api.md) for full details.
+See [Mail Operations API](../tree/main/infrastructure/web/api/routes/mail.api.md) for full details.
 
 ---
 
