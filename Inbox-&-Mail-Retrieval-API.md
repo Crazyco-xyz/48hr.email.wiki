@@ -1,4 +1,4 @@
-See [Inbox & Mail Retrieval API](../api/routes/inbox.api.md) for full details.
+See [Inbox & Mail Retrieval API](../tree/main/infrastructure/web/api/routes/inbox.api.md) for full details.
 
 ---
 
