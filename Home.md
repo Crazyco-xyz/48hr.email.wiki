@@ -1,4 +1,4 @@
-Welcome to the 48hr.email API documentation wiki!
+Welcome to the 48hr.email API documentation!
 
 ## Overview
 This wiki provides detailed documentation for all API endpoints available in the 48hr.email service, including authentication, account management, inbox/mail operations, statistics, configuration, and inbox locking.
